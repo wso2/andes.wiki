@@ -1,3 +1,5 @@
+# Qpid Subsriptions
+
 | Attribute         | Queue          | Durable Topic  | Shared Durable | Normal Topic   |
 |-------------------|----------------|----------------|----------------|----------------|
 | isBoundToTopic    | False          | True           | True           | True           |
@@ -10,3 +12,8 @@
 | Cluster Map       | Queue          | Topic          | Topic          | Topic          |
 | SDW storage Queue | Target Queue   | Target Queue   | Target Queue   | Temp Topic Q   |
 | SDW destination   | Queue Name     | Target Queue   | Target Queue   |                |
+
+# MQTT Subscriptions
+
+| Attribute         | Queue          | Durable Topic  | Shared Durable | Normal Topic   |
+|-------------------|----------------|----------------|----------------|----------------|
