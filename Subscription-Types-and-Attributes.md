@@ -15,5 +15,5 @@
 
 # MQTT Subscriptions
 
-| Attribute         | Queue          | Durable Topic  | Shared Durable | Normal Topic   |
-|-------------------|----------------|----------------|----------------|----------------|
+| Attribute         | Durable Topic  | Normal Topic   |
+|-------------------|----------------|----------------|
