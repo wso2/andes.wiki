@@ -17,3 +17,13 @@
 
 | Attribute         | Durable Topic  | Normal Topic   |
 |-------------------|----------------|----------------|
+| isBoundToTopic    | True           | True            |
+| isDurable         | True           | False           |
+| subID             | Target Queue   | Qpid Generated  |
+| Destination       | Topic Name     | Topic Name      |
+| Storage Queue     | Target Queue   | Temp Topic Queue|
+| Target Queue      | clientID:subID | tmp_IP_int      |
+| Local Map         | Queue          | Topic           |
+| Cluster Map       | Topic          | Topic           |
+| SDW storage Queue | Target Queue   | Temp Topic Queue|
+| SDW destination   | Target Queue   | Topic Name      |
