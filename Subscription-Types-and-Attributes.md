@@ -28,7 +28,7 @@
 | SDW storage Queue | Target Queue          | Temp Topic Queue       |
 | SDW destination   | Target Queue          | Topic Name             |
 
-## MQTT Slot delivery work initialization
+## MQTT Slot delivery worker initialization
 
 |         | Clean session = True      | Clean session = False      |
 |---------|---------------------------|----------------------------|
