@@ -36,4 +36,4 @@
 | QOS = 1 | Target Queue, Destination | Target Queue, Target Queue |
 | QOS = 2 | Target Queue, Destination | Target Queue, Target Queue | 
 
-* Items in each cell correspond to SDW storage queue, SDW destination
+\* Items in each cell correspond to SDW storage queue, SDW destination
